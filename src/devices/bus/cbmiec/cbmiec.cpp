@@ -696,6 +696,7 @@ int cbm_iec_device::get_signal(int signal, const attotime &time)
 #include "vic1515.h"
 #include "vic1520.h"
 #include "vic1525.h"
+#include "alphacom_vp42.h"
 
 void cbm_iec_devices(device_slot_interface &device)
 {
@@ -757,4 +758,5 @@ void cbm_iec_printer_devices(device_slot_interface &device)
 	device.option_add("vic1515", VIC1515);
 	device.option_add("vic1520", VIC1520);
 	device.option_add("vic1525", VIC1525);
+	device.option_add("vp42", ALPHACOM_VP42);
 }

@@ -1770,6 +1770,8 @@ if BUSES["CBMIEC"] then
 		MAME_DIR .. "src/devices/bus/cbmiec/c5181.h",
 		MAME_DIR .. "src/devices/bus/cbmiec/clipper_fdd.cpp",
 		MAME_DIR .. "src/devices/bus/cbmiec/clipper_fdd.h",
+		MAME_DIR .. "src/devices/bus/cbmiec/alphacom_vp42.cpp",
+		MAME_DIR .. "src/devices/bus/cbmiec/alphacom_vp42.h",
 	}
 
 	dependency {
