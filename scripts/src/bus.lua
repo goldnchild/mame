@@ -194,6 +194,8 @@ if BUSES["A2BUS"] then
 		MAME_DIR .. "src/devices/bus/a2bus/titan3plus2.h",
 		MAME_DIR .. "src/devices/bus/a2bus/transwarp.cpp",
 		MAME_DIR .. "src/devices/bus/a2bus/transwarp.h",
+		MAME_DIR .. "src/devices/bus/a2bus/ufonic.cpp",
+		MAME_DIR .. "src/devices/bus/a2bus/ufonic.h",
 		MAME_DIR .. "src/devices/bus/a2bus/uniprint.cpp",
 		MAME_DIR .. "src/devices/bus/a2bus/uniprint.h",
 		MAME_DIR .. "src/devices/bus/a2bus/uthernet.cpp",

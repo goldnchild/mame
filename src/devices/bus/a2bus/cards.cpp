@@ -78,6 +78,7 @@
 #include "titan3plus2.h"
 #include "transwarp.h"
 #include "uniprint.h"
+#include "ufonic.h"
 #include "uthernet.h"
 #include "vistaa800.h"
 
@@ -265,6 +266,7 @@ void apple2e_cards(device_slot_interface &device)
 	device.option_add("sic", A2BUS_SIC);                       // Apple II Serial Interface Card
 	device.option_add("sweetalk", A2BUS_SWEETALK);             // Micromint Sweet Talker Phonetic Speech Synthesizer Interface
 	device.option_add("clock", APPLE_CLOCK);                   // Mountain Hardware Apple Clock
+	device.option_add("ufonic", A2BUS_UFONIC);                   // Ufonic Speech Card
 }
 
 void apple2gs_cards(device_slot_interface &device)
