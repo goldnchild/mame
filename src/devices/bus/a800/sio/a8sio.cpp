@@ -34,6 +34,9 @@
 #include "a8sio.h"
 
 #include "atari810.h"
+#include "atari820.h"
+#include "atari1025.h"
+#include "atari1029.h"
 #include "atari1050.h"
 #include "atarifdc.h"
 #include "cassette.h"
@@ -209,6 +212,9 @@ void device_a8sio_card_interface::ready_w(int state)
 void a8sio_cards(device_slot_interface &device)
 {
 	device.option_add("a810", ATARI810);
+	device.option_add("a820", ATARI820);
+	device.option_add("a1025", ATARI1025);
+	device.option_add("a1029", ATARI1029);
 	device.option_add("a1050", ATARI1050);
 	device.option_add("cassette", A8SIO_CASSETTE);
 	device.option_add("fdc", ATARI_FDC);

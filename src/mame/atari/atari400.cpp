@@ -2104,6 +2104,7 @@ void a400_state::atari_common(machine_config &config)
 
 	ATARI_ANTIC(config, m_antic);
 	m_antic->set_gtia_tag(m_gtia);
+	m_antic->set_screen("screen");
 
 	/* devices */
 	PIA6821(config, m_pia);
