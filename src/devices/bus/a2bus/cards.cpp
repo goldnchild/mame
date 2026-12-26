@@ -58,6 +58,7 @@
 #include "grappler.h"
 #include "ibsap2.h"
 #include "lancegs.h"
+#include "lcsisprite.h"
 #include "laser128.h"
 #include "mouse.h"
 #include "noisemaker.h"
@@ -144,6 +145,7 @@ void apple2_cards(device_slot_interface &device)
 	device.option_add("ezcgi9938", A2BUS_EZCGI_9938);          // E-Z Color Graphics Interface (TMS9938)
 	device.option_add("ezcgi9958", A2BUS_EZCGI_9958);          // E-Z Color Graphics Interface (TMS9958)
 	device.option_add("ssprite", A2BUS_SSPRITE);               // Synetix SuperSprite Board
+	device.option_add("lcsisprite", A2BUS_LCSISPRITE);         // LCSI Sprite Logo Board
 	device.option_add("ssbapple", A2BUS_SSBAPPLE);             // SSB Apple speech board
 	device.option_add("4play", A2BUS_4PLAY);                   // 4Play Joystick Card (Rev. B)
 	device.option_add("snesmax", A2BUS_SNES_MAX);              // SNES MAX controller adapter
@@ -231,6 +233,7 @@ void apple2e_cards(device_slot_interface &device)
 //  device.option_add("magicmusician", A2BUS_MAGICMUSICIAN);   // Magic Musician Card
 	device.option_add("pcxport", A2BUS_PCXPORTER);             // Applied Engineering PC Transporter
 	device.option_add("ssprite", A2BUS_SSPRITE);               // Synetix SuperSprite Board
+	device.option_add("lcsisprite", A2BUS_LCSISPRITE);         // LCSI Sprite Logo Board
 	device.option_add("ssbapple", A2BUS_SSBAPPLE);             // SSB Apple speech board
 	device.option_add("twarp", A2BUS_TRANSWARP);               // AE TransWarp accelerator
 	device.option_add("vulcan", A2BUS_VULCANIIE);              // Applied Engineering Vulcan IDE drive

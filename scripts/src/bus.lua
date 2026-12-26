@@ -156,6 +156,8 @@ if BUSES["A2BUS"] then
 		MAME_DIR .. "src/devices/bus/a2bus/lancegs.h",
 		MAME_DIR .. "src/devices/bus/a2bus/laser128.cpp",
 		MAME_DIR .. "src/devices/bus/a2bus/laser128.h",
+		MAME_DIR .. "src/devices/bus/a2bus/lcsisprite.cpp",
+		MAME_DIR .. "src/devices/bus/a2bus/lcsisprite.h",
 		MAME_DIR .. "src/devices/bus/a2bus/mouse.cpp",
 		MAME_DIR .. "src/devices/bus/a2bus/mouse.h",
 		MAME_DIR .. "src/devices/bus/a2bus/nippelclock.cpp",
